@@ -1,0 +1,6 @@
+A servlet is a Java programming language class used to extend the capabilities of servers,
+mainly web servers, to handle requests and generate responses dynamically. It operates on 
+the server side and primarily handles HTTP requests, providing a way to create dynamic web 
+content and web applications. Servlets implement the Servlet interface and run inside a servlet
+container (such as Tomcat), which manages their lifecycle and processes requests and responses
+through methods like doGet and doPost for HTTP-specific services.
